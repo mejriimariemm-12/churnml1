@@ -1,0 +1,44 @@
+[
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Contrat",
+            "detail": "1 an avec 15% de r\u00e9duction",
+            "message": "",
+            "churn_prediction": "Yes"
+        },
+        "status": "pending",
+        "timestamp": "2025-04-27 13:47:48",
+        "response_timestamp": null,
+        "churn_prediction": "Yes"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction",
+            "detail": "10% pendant 3 mois",
+            "message": "",
+            "churn_prediction": "Yes"
+        },
+        "status": "pending",
+        "timestamp": "2025-04-27 13:57:30",
+        "response_timestamp": null,
+        "churn_prediction": "Yes"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction",
+            "detail": "10% pendant 3 mois",
+            "message": "",
+            "churn_prediction": "Yes"
+        },
+        "status": "pending",
+        "timestamp": "2025-04-27 15:35:45",
+        "response_timestamp": null,
+        "churn_prediction": "Yes"
+    }
+]

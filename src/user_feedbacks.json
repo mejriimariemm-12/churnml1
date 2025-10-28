@@ -1,0 +1,1644 @@
+[
+    {
+        "username": "mariem",
+        "feedback_type": "trop_cher",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-06 19:52:36",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes"
+    },
+    {
+        "username": "hello",
+        "feedback_type": "autre",
+        "custom_feedback": "intime",
+        "rating": 3,
+        "timestamp": "2025-04-06 21:30:44",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes"
+    },
+    {
+        "username": "mariem2",
+        "feedback_type": "service_mediocre",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-06 21:35:17",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes"
+    },
+    {
+        "username": "mariem3",
+        "feedback_type": "service_mediocre",
+        "custom_feedback": null,
+        "rating": 2,
+        "timestamp": "2025-04-07 14:26:19",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes"
+    },
+    {
+        "username": "test",
+        "feedback_type": "fonctionnalites",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-07 23:53:46",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes"
+    },
+    {
+        "username": "test2",
+        "feedback_type": "service_mediocre",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-08 00:01:44",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "marieem3",
+        "feedback_type": "client_impoli",
+        "custom_feedback": null,
+        "rating": 2,
+        "timestamp": "2025-04-10 16:36:45",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "test3",
+        "feedback_type": "service_mediocre",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-12 11:48:05",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "test4",
+        "feedback_type": "trop_cher",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-12 12:12:28",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "test5",
+        "feedback_type": "service_mediocre",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-12 15:38:39",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "hiba",
+        "feedback_type": "trop_cher",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-17 14:14:28",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "mariemmejri",
+        "feedback_type": "service_mediocre",
+        "custom_feedback": null,
+        "rating": 3,
+        "timestamp": "2025-04-23 10:51:23",
+        "offer_shown": false,
+        "offer_accepted": null,
+        "churn_result": "Yes",
+        "offer_type": null,
+        "offer_impact": null
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "R\u00e9clamation",
+        "custom_feedback": "",
+        "rating": 3,
+        "timestamp": "2025-05-03 11:45:18",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [
+            "Protection appareil"
+        ]
+    },
+    {
+        "username": "barbara.wilson",
+        "feedback_type": "Demande d'information",
+        "custom_feedback": "En effet, j\u2019ai constat\u00e9 un montant anormalement \u00e9lev\u00e9 sur cette facture, notamment une surfacturation de SMS hors forfait, alors que je n\u2019ai pas effectu\u00e9 d\u2019usage sortant inhabituel et que je suis cens\u00e9 b\u00e9n\u00e9ficier d\u2019un forfait illimit\u00e9 [ou autre offre].\n\nJe vous prie de bien vouloir v\u00e9rifier les d\u00e9tails de cette facturation et de proc\u00e9der au remboursement du montant ind\u00fbment pr\u00e9lev\u00e9. Je joins \u00e0 cette lettre une copie de ma facture ainsi que les relev\u00e9s n\u00e9cessaires.\n\nDans l\u2019attente d\u2019un retour rapide de votre part, je vous remercie de l\u2019attention port\u00e9e \u00e0 ma demande et reste \u00e0 votre disposition pour toute information compl\u00e9mentaire",
+        "rating": 3,
+        "timestamp": "2025-05-03 17:23:36",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [
+            "TV en streaming"
+        ]
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "Probl\u00e8me technique",
+        "custom_feedback": "un service nul de chez nul ",
+        "rating": 2,
+        "timestamp": "2025-05-05 11:02:34",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [
+            "T\u00e9l\u00e9phonie"
+        ]
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "Probl\u00e8me technique",
+        "custom_feedback": "",
+        "rating": 3,
+        "timestamp": "2025-05-08 10:58:07",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [
+            "T\u00e9l\u00e9phonie"
+        ]
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-09 00:39:47",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746744499.921089"
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-09 01:14:59",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "neutral",
+        "offer_id": "df7e89af-3831-4c50-92f3-427da83f59ff"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-09 10:35:49",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "satisfied",
+        "offer_id": "1746783284.342128"
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-09 11:49:01",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "disappointed",
+        "offer_id": "1746787670.029675"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-09 20:58:31",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746817104.703611"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "callback_request",
+        "custom_feedback": "Demande rappel suite rejet offre 1746826933.228462",
+        "rating": null,
+        "timestamp": "2025-05-10 05:20:53",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746826933.228462"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming'] | Budget: 52",
+        "rating": null,
+        "timestamp": "2025-05-10 05:21:08",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746826933.228462"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "callback_request",
+        "custom_feedback": "Demande rappel suite rejet offre 1746827096.190523",
+        "rating": null,
+        "timestamp": "2025-05-10 05:57:17",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746827096.190523",
+        "callback_request": true,
+        "preferences": [],
+        "budget": null
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 05:57:31",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746827096.190523",
+        "callback_request": false,
+        "preferences": [
+            "T\u00e9l\u00e9phonie illimit\u00e9e"
+        ],
+        "budget": 70
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:08:59",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746820612.685221"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:03",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746820612.685221"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:05",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746820612.685221"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:10",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746826933.228462"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:13",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746827096.190523"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:16",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746827096.190523"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:26",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746873491.407771"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:37",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746854457.896506"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:40",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746873491.407771"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:09:48",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746827096.190523"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:16:55",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746873491.407771"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['T\u00e9l\u00e9phonie illimit\u00e9e'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:17:17",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746873491.407771"
+    },
+    {
+        "username": "ashley.stafford",
+        "feedback_type": "callback_request",
+        "custom_feedback": "Demande rappel suite rejet offre 1746883128.345664",
+        "rating": null,
+        "timestamp": "2025-05-10 14:19:33",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746883128.345664"
+    },
+    {
+        "username": "ashley.stafford",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['Support premium'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 14:19:41",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746883128.345664"
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "callback_request",
+        "custom_feedback": "Demande rappel suite rejet offre 1746892403.123079",
+        "rating": null,
+        "timestamp": "2025-05-10 16:54:44",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746892403.123079"
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming'] | Budget: 54",
+        "rating": null,
+        "timestamp": "2025-05-10 16:54:46",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746892403.123079"
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming'] | Budget: 53",
+        "rating": null,
+        "timestamp": "2025-05-10 17:05:13",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746893045.154662"
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "callback_request",
+        "custom_feedback": "Demande rappel suite rejet offre 1746897063.986051",
+        "rating": null,
+        "timestamp": "2025-05-10 18:12:19",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746897063.986051",
+        "preferences_sent": false
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 18:12:22",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746897063.986051",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "callback_request",
+        "custom_feedback": "Demande rappel suite rejet offre 1746896119.324046",
+        "rating": null,
+        "timestamp": "2025-05-10 22:19:50",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746896119.324046",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming', 'Support premium', 'R\u00e9duction fid\u00e9lit\u00e9'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-10 22:19:57",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746896119.324046",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:35:04",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746896115.871539",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 14:35:13",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "satisfied",
+        "offer_id": "1747044727.10364",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: ['TV en streaming'] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:35:23",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1747056859.692354",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:35:51",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746827096.190523",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 14:35:55",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746850772.583671",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 14:35:57",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746852970.356808",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:05",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746896113.023212",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:13",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746896091.502461",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:16",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746893045.154662",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:20",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746873491.407771",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:23",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746849728.541814",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:26",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746826933.228462",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: [] | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-12 14:36:28",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1746820612.685221",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 23:06:43",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "satisfied",
+        "offer_id": "1746896108.745045",
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "offer_evaluation",
+        "custom_feedback": "",
+        "rating": null,
+        "timestamp": "2025-05-12 23:06:47",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": "very_satisfied",
+        "offer_id": "1746884867.755758",
+        "preferences_sent": false
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: T\u00e9l\u00e9phonie illimit\u00e9e | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-16 14:38:29",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1747402626.664835",
+        "preferences_sent": true
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: TV en streaming, Support premium, T\u00e9l\u00e9phonie illimit\u00e9e, Internet haut d\u00e9bit, R\u00e9duction fid\u00e9lit\u00e9 | Budget: 70",
+        "rating": null,
+        "timestamp": "2025-05-16 15:01:55",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1747402710.233677",
+        "preferences_sent": true
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: TV en streaming | Budget: 70 | Disponibilit\u00e9: 9h-12h",
+        "rating": null,
+        "timestamp": "2025-05-16 17:08:20",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1747404115.557469",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: TV en streaming | Budget: 70 | Disponibilit\u00e9: 9h-12h",
+        "rating": null,
+        "timestamp": "2025-05-18 11:26:19",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": "1747386002.542729",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Raison du refus: L'offre ne correspond pas \u00e0 mes besoins",
+        "rating": null,
+        "timestamp": "2025-05-21 02:01:55",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": null,
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Raison du refus: L'offre ne correspond pas \u00e0 mes besoins",
+        "rating": null,
+        "timestamp": "2025-05-21 02:02:01",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": null,
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "custom_feedback": "Pr\u00e9f\u00e9rences: |Budget: 70|Disponibilit\u00e9: En semaine (9h-18h)",
+        "rating": null,
+        "timestamp": "2025-05-21 03:36:59",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [],
+        "offer_evaluation": null,
+        "offer_id": null,
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "Suggestion d'am\u00e9lioration",
+        "custom_feedback": "Depuis plusieurs semaines, je constate une d\u00e9gradation significative de la connexion Internet : d\u00e9bits instables, coupures fr\u00e9quentes, temps de chargement anormalement longs, ce qui nuit fortement \u00e0 mes activit\u00e9s professionnelles et personnelles en ligne.\n\nFace \u00e0 cette situation, je vous demande de bien vouloir :\nV\u00e9rifier l\u2019\u00e9tat de ma ligne et effectuer toute intervention n\u00e9cessaire pour r\u00e9tablir une qualit\u00e9 de service conforme \u00e0 votre engagement.\n\nM\u2019informer sur une \u00e9ventuelle mise \u00e0 jour de l\u2019infrastructure locale, notamment le passage \u00e0 la fibre optique ou l\u2019am\u00e9lioration du r\u00e9seau ADSL existant.\n\nPar ailleurs, je me permets de vous sugg\u00e9rer l\u2019am\u00e9lioration suivante :\n\nMettre en place un syst\u00e8me de surveillance proactive de la qualit\u00e9 des lignes ADSL dans les zones \u00e0 d\u00e9bit limit\u00e9, avec notification automatique au client en cas de perturbation prolong\u00e9e, et compensation adapt\u00e9e lorsque le service minimum garanti n\u2019est pas respect\u00e9.\nJe vous remercie par avance de l\u2019attention port\u00e9e \u00e0 cette demande, ",
+        "rating": 2,
+        "timestamp": "2025-05-22 14:31:35",
+        "churn_result": null,
+        "prediction_probability": null,
+        "services": [
+            "Internet DSL"
+        ],
+        "offer_evaluation": null,
+        "offer_id": null,
+        "preferences_sent": false
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "service_feedback",
+        "timestamp": "2025-05-22 16:47:50",
+        "custom_feedback": "",
+        "rating": 2,
+        "services": [
+            "Internet DSL"
+        ]
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 02:00:08",
+        "custom_feedback": "Budget: 70",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 02:00:12",
+        "custom_feedback": "Budget: 70",
+        "preferences_sent": true
+    },
+    {
+        "username": "ronald.md",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 02:38:18",
+        "custom_feedback": "Budget: 83",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 04:47:44",
+        "custom_feedback": "Budget: 25",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 04:47:47",
+        "custom_feedback": "Budget: 25",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 04:47:51",
+        "custom_feedback": "Budget: 25",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 05:23:43",
+        "custom_feedback": "Budget: 60",
+        "preferences_sent": true
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 15:48:16",
+        "custom_feedback": "Budget: 75",
+        "preferences_sent": true
+    },
+    {
+        "username": "david.trujillo",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-24 16:00:19",
+        "custom_feedback": "Budget: 75",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 09:58:46",
+        "custom_feedback": "Budget: 50, Raison: Dur\u00e9e insuffisante",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 09:59:36",
+        "custom_feedback": "Budget: 50, Raison: Dur\u00e9e insuffisante",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 10:41:54",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 12:35:05",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 12:36:05",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 12:49:36",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 12:49:37",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 12:50:57",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 12:51:47",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 13:12:24",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 13:30:29",
+        "custom_feedback": "Budget: 50, Raison: Dur\u00e9e insuffisante",
+        "preferences_sent": true
+    },
+    {
+        "username": "arthur.davis",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 13:57:43",
+        "custom_feedback": "Budget: 50, Raison: Services inadapt\u00e9s",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 14:15:32",
+        "custom_feedback": "Budget: 50, Raison: Services inadapt\u00e9s",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 14:15:46",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 14:28:01",
+        "custom_feedback": "Budget: 50, Raison: Autre",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 14:28:13",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 15:27:20",
+        "custom_feedback": "Budget: 50, Raison: Services inadapt\u00e9s",
+        "offer_id": "1748183203.99536",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:32:48",
+        "custom_feedback": "Budget: 50, Raison: Dur\u00e9e insuffisante",
+        "offer_id": "b6027409-3756-417d-b637-1d3dc29c57a2",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:32:53",
+        "custom_feedback": "Budget: 50, Raison: Dur\u00e9e insuffisante",
+        "offer_id": "b6027409-3756-417d-b637-1d3dc29c57a2",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:33:50",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "b6027409-3756-417d-b637-1d3dc29c57a2",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:33:52",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "b6027409-3756-417d-b637-1d3dc29c57a2",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:34:58",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "b6027409-3756-417d-b637-1d3dc29c57a2",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:44:07",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "62fe63bb-21df-4549-b9d2-159d20559f18",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:46:23",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "c4d3334a-33e5-48f6-866b-ff0b386e474b",
+        "preferences_sent": true
+    },
+    {
+        "username": "ronald.md",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 16:54:06",
+        "custom_feedback": "Budget: 58, Raison: Dur\u00e9e insuffisante",
+        "offer_id": "37d7ea83-2ef9-45a0-948a-5c1c22f93a84",
+        "preferences_sent": true
+    },
+    {
+        "username": "0004-TLHLJ",
+        "feedback_type": "offer_evaluation",
+        "timestamp": "2025-05-25 21:50:02",
+        "custom_feedback": "",
+        "offer_evaluation": "satisfied",
+        "offer_id": "ebcc7b36-f18e-4681-8726-b8dc7ff848ec"
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "service_feedback",
+        "timestamp": "2025-05-25 21:50:12",
+        "custom_feedback": "",
+        "rating": 3,
+        "services": [
+            "Internet Fiber optic"
+        ]
+    },
+    {
+        "username": "0004-TLHLJ",
+        "feedback_type": "offer_evaluation",
+        "timestamp": "2025-05-25 21:50:16",
+        "custom_feedback": "",
+        "offer_evaluation": "satisfied",
+        "offer_id": "ebcc7b36-f18e-4681-8726-b8dc7ff848ec"
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 21:53:07",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "e3a36c6b-f227-45c4-bd9f-a857d12dcdde",
+        "preferences_sent": true
+    },
+    {
+        "username": "0023-XUOPT",
+        "feedback_type": "offer_evaluation",
+        "timestamp": "2025-05-25 21:53:30",
+        "custom_feedback": "",
+        "offer_evaluation": "neutral",
+        "offer_id": "7b81bce7-7f98-496d-afe7-dd9d71d58bb7"
+    },
+    {
+        "username": "0023-XUOPT",
+        "feedback_type": "offer_evaluation",
+        "timestamp": "2025-05-25 21:53:48",
+        "custom_feedback": "",
+        "offer_evaluation": "neutral",
+        "offer_id": "7b81bce7-7f98-496d-afe7-dd9d71d58bb7"
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 22:46:35",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "27e4525c-bb23-436b-9f47-cfaef87e1c87",
+        "preferences_sent": true
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 22:50:03",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "27e4525c-bb23-436b-9f47-cfaef87e1c87",
+        "preferences_sent": true
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-25 22:52:09",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "27e4525c-bb23-436b-9f47-cfaef87e1c87",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:17:01",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:17:16",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:29:21",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:34:28",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:34:40",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:38:08",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:44:19",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:49:16",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:52:04",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 01:54:47",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:00:33",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:00:52",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:01:09",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:01:18",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:01:49",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:01:57",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:06:55",
+        "custom_feedback": "Budget: 52, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:07:14",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:07:30",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:07:41",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:08:08",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:08:17",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:08:39",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:09:07",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:09:17",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:15:45",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:15:55",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:29:05",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:29:21",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:29:51",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:30:05",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:30:14",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:30:39",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:41:23",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:44:58",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:45:02",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:45:03",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:45:08",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:45:21",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:49:24",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:49:26",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:49:33",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:49:36",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "80823c5a-b950-4c72-b537-fb632706d9d3",
+        "preferences_sent": true
+    },
+    {
+        "username": "paula.howell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 02:50:05",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "d45cb8cb-a0fd-4411-98ae-6d6f72c66ea6",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 05:19:13",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 05:20:34",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 05:20:37",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 05:20:43",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 05:24:00",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-26 05:31:15",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "preferences_sent": true
+    },
+    {
+        "username": "marc.rodriguez",
+        "feedback_type": "service_feedback",
+        "timestamp": "2025-05-26 10:00:54",
+        "custom_feedback": "",
+        "rating": 2,
+        "services": [
+            "Lignes multiples"
+        ]
+    },
+    {
+        "username": "ashley.stafford",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-27 05:55:53",
+        "custom_feedback": "Budget: 50, Raison: Trop cher",
+        "offer_id": "0a3728e7-9188-48db-ad94-824203c58bc4",
+        "preferences_sent": true
+    },
+    {
+        "username": "scott.henderson",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-05-27 13:17:10",
+        "custom_feedback": "Budget: 50, Raison: Services inadapt\u00e9s",
+        "offer_id": "3cb44a0d-3712-4390-a917-476112ae35ef",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-06-02 20:31:10",
+        "custom_feedback": "Budget: 73",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-06-05 08:57:45",
+        "custom_feedback": "Budget: 98",
+        "preferences_sent": true
+    },
+    {
+        "username": "jessica.kelly",
+        "feedback_type": "preferences_update",
+        "timestamp": "2025-06-05 08:58:17",
+        "custom_feedback": "Budget: 98",
+        "preferences_sent": true
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "offer_rejection",
+        "timestamp": "2025-06-05 10:13:04",
+        "custom_feedback": "Nous sommes navr\u00e9s que vous ayez refus\u00e9 notre offre. \n                    Votre feedback est important pour nous. \n                    Raison du refus: Les services propos\u00e9s ne me conviennent pas\nBudget pr\u00e9f\u00e9r\u00e9: 73$\n\nNous vous contacterons dans les plus brefs d\u00e9lais pour trouver une meilleure solution.",
+        "offer_id": "1749114647.364536"
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "offer_rejection",
+        "timestamp": "2025-06-06 15:35:47",
+        "custom_feedback": "Refus de l'offre du 2025-06-06 15:34:53\nRaison: Les services propos\u00e9s ne me conviennent pas\nBudget souhait\u00e9: 72$\nServices demand\u00e9s: Internet Haut D\u00e9bit\n",
+        "offer_id": "1749220493.482956"
+    },
+    {
+        "username": "lorraine.cook",
+        "feedback_type": "offer_rejection",
+        "timestamp": "2025-06-06 15:36:38",
+        "custom_feedback": "Refus de l'offre du 2025-06-06 15:34:53\nRaison: Le prix est trop \u00e9lev\u00e9\nBudget souhait\u00e9: 72$\nServices demand\u00e9s: T\u00e9l\u00e9phonie Illimit\u00e9e\n",
+        "offer_id": "1749220493.482956"
+    },
+    {
+        "username": "gilbert.powell",
+        "feedback_type": "offer_rejection",
+        "timestamp": "2025-06-06 15:39:36",
+        "custom_feedback": "Refus de l'offre du 2025-06-06 15:38:35\nRaison: Je ne suis pas satisfait du service actuel\nBudget souhait\u00e9: 73$\nServices demand\u00e9s: T\u00e9l\u00e9vision par c\u00e2ble, Services de Streaming\n",
+        "offer_id": "1749220715.385943"
+    },
+    {
+        "username": "marc.rodriguez",
+        "feedback_type": "offer_rejection",
+        "timestamp": "2025-06-06 15:46:14",
+        "custom_feedback": "Refus de l'offre du 2025-06-06 15:45:06\nRaison: Les services propos\u00e9s ne me conviennent pas\nBudget souhait\u00e9: 83$\n",
+        "offer_id": "1749221106.29232"
+    },
+    {
+        "username": "0082-OQIQY",
+        "feedback_type": null,
+        "timestamp": "2025-06-07 23:27:49",
+        "churn_result": "Yes",
+        "prediction_probability": 0.5388421696251036
+    }
+]

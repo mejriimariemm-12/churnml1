@@ -1,0 +1,4 @@
+Username,Prediction_Date,Prediction_Time,Churn_Label,Churn_Probability
+admin,2025-04-03,00:09,No,35.62470513374593
+admin,2025-04-03,00:09,No,48.43736060048058
+admin,2025-04-03,00:10,Yes,51.81621725339474

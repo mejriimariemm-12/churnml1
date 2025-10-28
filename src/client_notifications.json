@@ -1,0 +1,409 @@
+[
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre Offre Bronze",
+        "timestamp": "2025-05-25 13:26:52",
+        "read": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre Offre Bronze",
+        "timestamp": "2025-05-25 13:26:58",
+        "read": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences est disponible!",
+        "timestamp": "2025-05-25 13:30:29",
+        "read": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre Offre Bronze - Nous pr\u00e9parons une nouvelle proposition",
+        "timestamp": "2025-05-25 13:30:29",
+        "read": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre Offre Bronze",
+        "timestamp": "2025-05-25 13:42:44",
+        "read": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences est disponible!",
+        "timestamp": "2025-05-25 13:57:43",
+        "read": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre Offre Bronze - Nous pr\u00e9parons une nouvelle proposition",
+        "timestamp": "2025-05-25 13:57:43",
+        "read": true
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre Offre Or",
+        "timestamp": "2025-05-25 14:01:13",
+        "read": true,
+        "read_at": "2025-05-25 21:53:34"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-25 14:13:59",
+        "read": true,
+        "read_at": "2025-05-26 04:20:13"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 14:15:32",
+        "read": true,
+        "read_at": "2025-05-26 02:58:24"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre  - Nous pr\u00e9parons une nouvelle proposition",
+        "timestamp": "2025-05-25 14:15:32",
+        "read": false
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 14:15:46",
+        "read": true,
+        "read_at": "2025-05-26 01:12:59"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre  - Nous pr\u00e9parons une nouvelle proposition",
+        "timestamp": "2025-05-25 14:15:46",
+        "read": false
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 14:28:01",
+        "read": true,
+        "read_at": "2025-05-26 02:58:11"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre  - Nous pr\u00e9parons une nouvelle proposition",
+        "timestamp": "2025-05-25 14:28:01",
+        "read": false
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 14:28:13",
+        "read": false
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre  - Nous pr\u00e9parons une nouvelle proposition",
+        "timestamp": "2025-05-25 14:28:13",
+        "read": false
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-25 15:25:24",
+        "read": true,
+        "offer_id": "1748183025.606402",
+        "read_at": "2025-05-25 16:34:14"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 15:27:20",
+        "read": true,
+        "read_at": "2025-05-25 16:34:23"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre ",
+        "timestamp": "2025-05-25 15:27:20",
+        "read": false,
+        "offer_id": "1748183203.99536"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera dans les 24h",
+        "timestamp": "2025-05-25 15:27:20",
+        "read": false
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 16:44:07",
+        "read": false
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre Offre Or",
+        "timestamp": "2025-05-25 16:44:07",
+        "read": false,
+        "offer_id": "62fe63bb-21df-4549-b9d2-159d20559f18"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "new_counter_offer",
+        "message": "Nous avons pr\u00e9par\u00e9 une nouvelle offre adapt\u00e9e \u00e0 vos besoins!",
+        "timestamp": "2025-05-25 16:44:07",
+        "read": false,
+        "offer_id": "30752c49-0bc1-4331-9804-799c79b2df92"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera dans les 24h",
+        "timestamp": "2025-05-25 16:44:07",
+        "read": false
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 16:46:23",
+        "read": false
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre Contre-offre Offre Or",
+        "timestamp": "2025-05-25 16:46:23",
+        "read": false,
+        "offer_id": "c4d3334a-33e5-48f6-866b-ff0b386e474b"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "new_counter_offer",
+        "message": "Nous avons pr\u00e9par\u00e9 une nouvelle offre adapt\u00e9e \u00e0 vos besoins!",
+        "timestamp": "2025-05-25 16:46:23",
+        "read": false,
+        "offer_id": "7c6125ef-0f5f-44a1-b327-bc0ef962f96e"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera dans les 24h",
+        "timestamp": "2025-05-25 16:46:23",
+        "read": false
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 16:54:06",
+        "read": false
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre Contrat \u00e0 Engagement",
+        "timestamp": "2025-05-25 16:54:06",
+        "read": false,
+        "offer_id": "37d7ea83-2ef9-45a0-948a-5c1c22f93a84"
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "type": "new_counter_offer",
+        "message": "Nous avons pr\u00e9par\u00e9 une nouvelle offre adapt\u00e9e \u00e0 vos besoins!",
+        "timestamp": "2025-05-25 16:54:06",
+        "read": false,
+        "offer_id": "b1394acf-004b-458b-98d7-b661f7ceb6a5"
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera dans les 24h",
+        "timestamp": "2025-05-25 16:54:06",
+        "read": false
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "type": "callback_completed",
+        "message": "Votre demande de rappel a \u00e9t\u00e9 trait\u00e9e",
+        "timestamp": "2025-05-25 20:46:53",
+        "read": false
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "type": "callback_completed",
+        "message": "Votre demande de rappel a \u00e9t\u00e9 trait\u00e9e",
+        "timestamp": "2025-05-25 21:11:00",
+        "read": false
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-25 21:41:58",
+        "read": false,
+        "offer_id": "dced1616-c2a7-46db-80dd-97ebc7d3fe12"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-25 21:53:07",
+        "read": false
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre ",
+        "timestamp": "2025-05-25 21:53:07",
+        "read": false,
+        "offer_id": "e3a36c6b-f227-45c4-bd9f-a857d12dcdde"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-25 21:53:25",
+        "read": false,
+        "offer_id": "7b81bce7-7f98-496d-afe7-dd9d71d58bb7"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_counter_offer",
+        "message": "Nouvelle offre disponible suite \u00e0 votre feedback",
+        "timestamp": "2025-05-26 03:21:12",
+        "read": false
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "new_offer",
+        "message": "Une nouvelle offre personnalis\u00e9e est disponible",
+        "timestamp": "2025-05-26 03:27:21",
+        "read": false
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera pour discuter de vos besoins",
+        "timestamp": "2025-05-26 04:11:13",
+        "read": true,
+        "read_at": "2025-05-26 04:20:12"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-26 05:38:29",
+        "read": false,
+        "offer_id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-26 05:43:03",
+        "read": false,
+        "offer_id": "5cae1e10-3191-408d-858a-b7fc49962f3c"
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-26 10:00:34",
+        "read": true,
+        "offer_id": "27ac7a80-07f4-4271-88a3-18fb07479147",
+        "read_at": "2025-05-26 10:00:43"
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-26 16:33:12",
+        "read": true,
+        "offer_id": "fb08e81b-44e2-4ea9-8c5c-f1dbdcc6f733",
+        "read_at": "2025-05-26 16:33:31"
+    },
+    {
+        "customer_id": "0018-NYROU",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-27 05:55:53",
+        "read": false
+    },
+    {
+        "customer_id": "0018-NYROU",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre ",
+        "timestamp": "2025-05-27 05:55:53",
+        "read": false,
+        "offer_id": "0a3728e7-9188-48db-ad94-824203c58bc4"
+    },
+    {
+        "customer_id": "0018-NYROU",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera dans les 24h",
+        "timestamp": "2025-05-27 05:55:53",
+        "read": false
+    },
+    {
+        "customer_id": "0018-NYROU",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-27 06:00:41",
+        "read": false,
+        "offer_id": "0a3728e7-9188-48db-ad94-824203c58bc4"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "type": "offer_accepted",
+        "message": "Vous avez accept\u00e9 l'offre ",
+        "timestamp": "2025-05-27 13:16:00",
+        "read": false,
+        "offer_id": "4d4d918b-66d0-4040-978f-1cf0e6ed230f"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "type": "new_offer",
+        "message": "Une nouvelle offre adapt\u00e9e \u00e0 vos pr\u00e9f\u00e9rences sera disponible bient\u00f4t!",
+        "timestamp": "2025-05-27 13:17:10",
+        "read": false
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "type": "offer_rejected",
+        "message": "Vous avez refus\u00e9 l'offre ",
+        "timestamp": "2025-05-27 13:17:10",
+        "read": false,
+        "offer_id": "3cb44a0d-3712-4390-a917-476112ae35ef"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "type": "callback_scheduled",
+        "message": "Un conseiller vous contactera dans les 24h",
+        "timestamp": "2025-05-27 13:17:10",
+        "read": false
+    }
+]

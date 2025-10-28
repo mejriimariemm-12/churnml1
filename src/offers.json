@@ -1,0 +1,2950 @@
+[
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Extension Internet DSL gratuite",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement DSL",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-21 02:00:36",
+        "response_timestamp": "2025-05-21 02:02:01",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1747789236.513047",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-21 02:00:49",
+        "response_timestamp": "2025-05-21 02:01:55",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1747789249.643398",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Alternative",
+            "detail": "Alternative bas\u00e9e sur votre feedback: L'offre ne correspond pas \u00e0 mes besoins",
+            "message": "Nous sommes navr\u00e9s que notre pr\u00e9c\u00e9dente offre ne vous ait pas convenu. Voici une nouvelle proposition sp\u00e9cialement adapt\u00e9e \u00e0 vos besoins.",
+            "targeted_services": [
+                "Internet DSL"
+            ],
+            "scheduled_time": "2025-05-21 02:03:55"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-21 02:01:55",
+        "id": "1747789315.307388",
+        "attempt": 2,
+        "response_timestamp": "2025-05-21 02:06:11",
+        "rejection_reason": "Deuxi\u00e8me refus - L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Alternative",
+            "detail": "Alternative bas\u00e9e sur votre feedback: L'offre ne correspond pas \u00e0 mes besoins",
+            "message": "Nous sommes navr\u00e9s que notre pr\u00e9c\u00e9dente offre ne vous ait pas convenu. Voici une nouvelle proposition sp\u00e9cialement adapt\u00e9e \u00e0 vos besoins.",
+            "targeted_services": [
+                "Internet DSL"
+            ],
+            "scheduled_time": "2025-05-21 02:04:01"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-21 02:02:01",
+        "id": "1747789321.171909",
+        "attempt": 2,
+        "response_timestamp": "2025-05-21 02:05:44"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-21 02:05:06",
+        "response_timestamp": "2025-05-21 02:05:49",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1747789506.927084",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Internet DSL",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement DSL",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-21 03:36:33",
+        "response_timestamp": "2025-05-21 03:36:59",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1747794993.754761",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur vos pr\u00e9f\u00e9rences: ",
+            "message": "Nous avons tenu compte de vos retours:\n- Budget: $70.0/mois\n- Disponibilit\u00e9: En semaine (9h-18h)\n- Services: ",
+            "targeted_services": [
+                ""
+            ],
+            "scheduled_time": "2025-05-21 03:38:59"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-21 03:36:59",
+        "id": "1747795019.549384",
+        "attempt": 2,
+        "response_timestamp": "2025-05-24 02:00:08",
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Internet DSL",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement DSL",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 01:59:00",
+        "response_timestamp": "2025-05-24 02:00:12",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748048340.568879",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $70.0/mois",
+            "message": "Nous avons tenu compte de votre budget:\n- Budget: $70.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 02:02:08"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 02:00:08",
+        "id": "1748048408.463346",
+        "attempt": 3,
+        "response_timestamp": "2025-05-24 04:47:44",
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $70.0/mois",
+            "message": "Nous avons tenu compte de votre budget:\n- Budget: $70.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 02:02:12"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 02:00:12",
+        "id": "1748048412.430767",
+        "attempt": 2,
+        "response_timestamp": "2025-05-24 04:47:47",
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Extension T\u00e9l\u00e9phonie de base gratuite",
+            "detail": "Promotion sur votre forfait t\u00e9l\u00e9phonique",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6186185000658575
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Support technique",
+                "TV en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 02:37:08",
+        "response_timestamp": "2025-05-24 02:38:18",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6186185000658575
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Support technique",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748050628.465888",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $83.0/mois",
+            "message": "Nous avons tenu compte de votre budget:\n- Budget: $83.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 04:38:18"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-24 02:38:18",
+        "id": "1748050698.238346",
+        "attempt": 2,
+        "rejection_based": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 04:47:04",
+        "response_timestamp": "2025-05-24 04:47:51",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748058424.15435",
+        "attempt": 1,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $25.0/mois",
+            "message": "Nous avons tenu compte de votre budget:\n- Budget: $25.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 06:47:51"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-24 04:47:51",
+        "id": "1748058471.18585",
+        "attempt": 2,
+        "rejection_based": true
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Extension Internet DSL gratuite",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement DSL",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [
+                "Internet DSL"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 05:22:53",
+        "response_timestamp": "2025-05-24 05:23:43",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [
+            "Internet DSL"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748060573.841644",
+        "attempt": 1,
+        "rejection_reason": "Je pr\u00e9f\u00e8re une autre solution"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $60.0/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Je pr\u00e9f\u00e8re une autre solution\n- Budget sugg\u00e9r\u00e9: $60.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 07:23:43"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-24 05:23:43",
+        "id": "1748060623.76794",
+        "attempt": 2,
+        "rejection_based": true
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.7807756106819657
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 15:45:56",
+        "response_timestamp": "2025-05-24 15:48:16",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.7807756106819657
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748097956.85961",
+        "attempt": 1,
+        "rejection_reason": "Je ne suis pas satisfait du service"
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $75.0/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Je ne suis pas satisfait du service\n- Budget sugg\u00e9r\u00e9: $75.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 17:48:16"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-24 15:48:16",
+        "id": "1748098096.166363",
+        "attempt": 2,
+        "rejection_based": true,
+        "response_timestamp": "2025-06-07 17:44:21"
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.7807756106819657
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-24 15:59:36",
+        "response_timestamp": "2025-05-24 16:00:19",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.7807756106819657
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748098776.564859",
+        "attempt": 1,
+        "rejection_reason": "Je pr\u00e9f\u00e8re une autre solution"
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $75.0/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Je pr\u00e9f\u00e8re une autre solution\n- Budget sugg\u00e9r\u00e9: $75.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-24 18:00:19"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-24 16:00:19",
+        "id": "1748098819.082137",
+        "attempt": 2,
+        "rejection_based": true,
+        "response_timestamp": "2025-06-07 17:44:16"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 08:43:03",
+        "response_timestamp": "2025-06-02 20:28:37",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "targeted_services": [
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748158983.663778",
+        "attempt": 1,
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "gilbert.powell",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 11% pendant 3 mois",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "discount": 11,
+            "duration": "3 mois",
+            "tier": "Argent"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-25 08:45:23",
+        "response_timestamp": null,
+        "churn_prediction": null,
+        "targeted_services": [
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748159123.835591",
+        "attempt": 1,
+        "tier": "Argent",
+        "discount": 11,
+        "duration": "3 mois"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "gilbert.powell",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 14% pendant 3 mois",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Protection appareil"
+            ],
+            "discount": 14,
+            "duration": "3 mois",
+            "tier": "Argent"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 08:50:39",
+        "response_timestamp": "2025-06-02 20:28:42",
+        "churn_prediction": null,
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Protection appareil"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748159439.791091",
+        "attempt": 1,
+        "tier": "Argent",
+        "discount": 14,
+        "duration": "3 mois"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 09:01:19",
+        "response_timestamp": "2025-05-25 14:01:13",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748160079.046735",
+        "attempt": 1,
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois"
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nDavid, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "David, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.7807756106819657
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 09:19:27",
+        "response_timestamp": "2025-06-07 17:44:12",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.7807756106819657
+        },
+        "targeted_services": [
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748161167.150052",
+        "attempt": 1,
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 5% pendant 3 mois\nServices inclus: Aucun\nMerci Arthur d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "message": "Merci Arthur d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [],
+            "tier": "Bronze",
+            "discount": 5,
+            "duration": "3 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 09:31:55",
+        "response_timestamp": "2025-05-25 13:57:43",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748161915.199003",
+        "attempt": 1,
+        "tier": "Bronze",
+        "discount": 5,
+        "duration": "3 mois",
+        "rejection_reason": "Services inadapt\u00e9s"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 12:34:17",
+        "response_timestamp": "2025-05-25 14:15:46",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748172857.298434",
+        "attempt": 1,
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 5% pendant 3 mois\nServices inclus: internet dsl\nMerci Arthur d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "message": "Merci Arthur d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [],
+            "tier": "Bronze",
+            "discount": 5,
+            "duration": "3 mois"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-25 13:15:10",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748175310.629903",
+        "attempt": 1,
+        "tier": "Bronze",
+        "discount": 5,
+        "duration": "3 mois"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Bronze Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $22.59/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Dur\u00e9e insuffisante\n- Budget sugg\u00e9r\u00e9: $22.59/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-25 14:00:29",
+            "discount": 25,
+            "duration": "3 mois"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-25 13:30:29",
+        "id": "1748176229.549584",
+        "attempt": 2,
+        "rejection_based": true,
+        "tier": "Bronze",
+        "discount": 25,
+        "duration": "3 mois"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 5% pendant 3 mois\nServices inclus: internet dsl\nMerci Arthur d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "message": "Merci Arthur d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6920721052258456
+            },
+            "targeted_services": [],
+            "tier": "Bronze",
+            "discount": 5,
+            "duration": "3 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 13:55:28",
+        "response_timestamp": "2025-05-25 14:13:59",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "targeted_services": [],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748177728.363309",
+        "attempt": 1,
+        "tier": "Bronze",
+        "discount": 5,
+        "duration": "3 mois"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Bronze Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $22.59/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Services inadapt\u00e9s\n- Budget sugg\u00e9r\u00e9: $22.59/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-25 14:27:43",
+            "discount": 25,
+            "duration": "3 mois"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-25 13:57:43",
+        "id": "1748177863.374598",
+        "attempt": 2,
+        "rejection_based": true,
+        "tier": "Bronze",
+        "discount": 25,
+        "duration": "3 mois"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 14:14:45",
+        "response_timestamp": "2025-05-25 14:15:32",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748178885.854051",
+        "attempt": 1,
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "rejection_reason": "Services inadapt\u00e9s"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 14:27:16",
+        "response_timestamp": "2025-05-25 14:28:13",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748179636.212158",
+        "attempt": 1,
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Jessica, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Jessica, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.719668096835732
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 15:23:45",
+        "response_timestamp": "2025-05-25 15:25:24",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": "partially_effective",
+        "evaluation": "neutral",
+        "evaluation_timestamp": "2025-06-08 00:48:11",
+        "id": "1748183025.606402",
+        "attempt": 1,
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "evaluation_comment": ""
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 85% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Jessica, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Jessica, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.719668096835732
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 15:26:43",
+        "response_timestamp": "2025-05-25 15:27:20",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "targeted_services": [
+            "Internet Fiber optic",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748183203.99536",
+        "attempt": 1,
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "rejection_reason": "Services inadapt\u00e9s"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "system",
+        "offer_details": {
+            "tier": "Or",
+            "color": "#FFD700",
+            "symbol": "\u2b50\ufe0f VIP",
+            "discount_range": [
+                15,
+                25
+            ],
+            "free_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "duration": "12 mois",
+            "type": "Offre Or",
+            "discount": 15,
+            "message": "Cher Jessica, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "active_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming",
+                "Films en streaming"
+            ],
+            "timestamp": "2025-05-25 16:43:46",
+            "status": "pending",
+            "id": "5073e127-17c9-407f-9ea7-f1c0edbda1a7",
+            "manager": "system"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 16:43:46",
+        "id": "62fe63bb-21df-4549-b9d2-159d20559f18",
+        "response_timestamp": "2025-05-25 16:44:07",
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "type": "Offre Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "tier": "Or",
+        "rejection_reason": "Trop cher",
+        "effectiveness": null
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "system",
+        "offer_details": {
+            "customerID": "0011-IGKFF",
+            "type": "Contre-offre Offre Or",
+            "tier": "Personnalis\u00e9",
+            "discount": 20,
+            "duration": "6 mois",
+            "manager": "system",
+            "status": "pending",
+            "original_offer_id": "62fe63bb-21df-4549-b9d2-159d20559f18",
+            "timestamp": "2025-05-25 16:44:07",
+            "id": "30752c49-0bc1-4331-9804-799c79b2df92",
+            "color": "#FFA500",
+            "symbol": "\ud83d\udd04",
+            "message": "Nouvelle proposition adapt\u00e9e \u00e0 votre budget de 50$",
+            "monthly_arpu": 50
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 16:44:07",
+        "id": "c4d3334a-33e5-48f6-866b-ff0b386e474b",
+        "response_timestamp": "2025-05-25 16:46:23",
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "type": "Contre-offre Offre Or",
+        "discount": 20,
+        "duration": "6 mois",
+        "tier": "Personnalis\u00e9",
+        "rejection_reason": "Trop cher",
+        "effectiveness": null
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "system",
+        "offer_details": {
+            "customerID": "0011-IGKFF",
+            "type": "Contre-offre Contre-offre Offre Or",
+            "tier": "Personnalis\u00e9",
+            "discount": 25,
+            "duration": "6 mois",
+            "manager": "system",
+            "status": "pending",
+            "original_offer_id": "c4d3334a-33e5-48f6-866b-ff0b386e474b",
+            "timestamp": "2025-05-25 16:46:23",
+            "id": "7c6125ef-0f5f-44a1-b327-bc0ef962f96e",
+            "color": "#FFA500",
+            "symbol": "\ud83d\udd04",
+            "message": "Nouvelle proposition adapt\u00e9e \u00e0 votre budget de 50$",
+            "monthly_arpu": 50
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 16:46:23",
+        "id": "438137be-1128-4805-a1b8-a1fff9d75f4f",
+        "response_timestamp": "2025-06-05 08:57:45",
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "type": "Contre-offre Contre-offre Offre Or",
+        "discount": 25,
+        "duration": "6 mois",
+        "tier": "Personnalis\u00e9",
+        "effectiveness": null,
+        "rejection_reason": "L'offre ne correspond pas \u00e0 mes besoins"
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Contrat \u00e0 Engagement",
+            "detail": "",
+            "message": "Cher Ronald, en tant que client VIP avec 3 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6186185000658575
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "T\u00e9l\u00e9phonie de base"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 16:53:03",
+        "id": "37d7ea83-2ef9-45a0-948a-5c1c22f93a84",
+        "response_timestamp": "2025-05-25 16:54:06",
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "type": "Contrat \u00e0 Engagement",
+        "discount": 15,
+        "duration": "12 mois",
+        "tier": "Or",
+        "rejection_reason": "Dur\u00e9e insuffisante",
+        "effectiveness": null
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "manager": "manager",
+        "offer_details": {
+            "customerID": "0013-EXCHZ",
+            "type": "Contre-offre Contrat \u00e0 Engagement",
+            "tier": "Personnalis\u00e9",
+            "discount": 20,
+            "duration": "6 mois",
+            "manager": "manager",
+            "status": "pending",
+            "original_offer_id": "37d7ea83-2ef9-45a0-948a-5c1c22f93a84",
+            "timestamp": "2025-05-25 16:54:06",
+            "id": "b1394acf-004b-458b-98d7-b661f7ceb6a5",
+            "color": "#FFA500",
+            "symbol": "\ud83d\udd04",
+            "message": "Nouvelle proposition adapt\u00e9e \u00e0 votre budget de 58$",
+            "monthly_arpu": 58
+        },
+        "status": "pending",
+        "timestamp": "2025-05-25 16:54:06",
+        "id": "7ea9576d-3df7-4d8a-a915-945f0315f6d0",
+        "response_timestamp": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "type": "Contre-offre Contrat \u00e0 Engagement",
+        "discount": 20,
+        "duration": "6 mois",
+        "tier": "Personnalis\u00e9",
+        "effectiveness": null
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 21:26:59",
+        "response_timestamp": "2025-06-02 20:31:10",
+        "id": "ebcc7b36-f18e-4681-8726-b8dc7ff848ec",
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois",
+        "customer_tenure": 4,
+        "monthly_charges": 73.9,
+        "evaluation": "satisfied",
+        "effectiveness": "effective",
+        "rejection_reason": "Je pr\u00e9f\u00e8re une autre solution"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 21:41:00",
+        "response_timestamp": "2025-05-25 21:41:58",
+        "id": "dced1616-c2a7-46db-80dd-97ebc7d3fe12",
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois",
+        "customer_tenure": 4,
+        "monthly_charges": 73.9
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-25 21:52:05",
+        "response_timestamp": "2025-05-25 21:53:25",
+        "id": "7b81bce7-7f98-496d-afe7-dd9d71d58bb7",
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "customer_tenure": 13,
+        "monthly_charges": 94.1,
+        "evaluation": "neutral",
+        "effectiveness": "effective"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-25 21:52:08",
+        "response_timestamp": "2025-05-25 21:53:07",
+        "id": "e3a36c6b-f227-45c4-bd9f-a857d12dcdde",
+        "tier": "Or",
+        "discount": 15,
+        "duration": "12 mois",
+        "customer_tenure": 13,
+        "monthly_charges": 94.1,
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "sync_timestamp": "2025-05-26 00:24:00",
+        "original_timestamp": "2025-05-26 00:24:48.764515",
+        "response_timestamp": "2025-06-02 20:32:11",
+        "id": "ff58a79c-ef9d-4475-ab89-3bc3a8508e16",
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois",
+        "customer_tenure": 4,
+        "monthly_charges": 73.9,
+        "timestamp": "2025-05-26 05:36:56"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "pending",
+        "sync_timestamp": "2025-05-26 00:24:00",
+        "original_timestamp": "2025-05-26 00:24:52.795553",
+        "response_timestamp": null,
+        "id": "14a38009-509e-4515-9bcb-b13aedd8f688",
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois",
+        "customer_tenure": 4,
+        "monthly_charges": 73.9,
+        "timestamp": "2025-05-26 05:36:56"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "pending",
+        "sync_timestamp": "2025-05-26 00:24:00",
+        "original_timestamp": "2025-05-26 00:24:55.788068",
+        "response_timestamp": null,
+        "id": "ef7a61cb-2457-429b-919d-562634c20274",
+        "tier": "Argent",
+        "discount": 10,
+        "duration": "6 mois",
+        "customer_tenure": 4,
+        "monthly_charges": 73.9,
+        "timestamp": "2025-05-26 05:36:56"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 00:58:59",
+        "response_timestamp": "2025-05-26 01:17:16",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 01:25:32",
+        "response_timestamp": "2025-05-26 01:54:47",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Adapt\u00e9e Or",
+            "detail": "R\u00e9duction de 25% - 12 mois",
+            "message": "Suite \u00e0 votre feedback (Raison : Trop cher), nous vous proposons une nouvelle offre avec 25% de r\u00e9duction.",
+            "discount": 25,
+            "duration": "12 mois",
+            "tier": "Or"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 01:54:47",
+        "response_timestamp": "2025-05-26 02:01:57",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Adapt\u00e9e Or",
+            "detail": "R\u00e9duction de 25% - 12 mois",
+            "message": "Suite \u00e0 votre feedback (Raison : Trop cher), nous vous proposons une nouvelle offre avec 25% de r\u00e9duction.",
+            "discount": 25,
+            "duration": "12 mois",
+            "tier": "Or"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 02:01:57",
+        "response_timestamp": "2025-05-26 02:09:17",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Adapt\u00e9e Or",
+            "detail": "R\u00e9duction de 25% - 12 mois",
+            "message": "Suite \u00e0 votre feedback (Raison : Trop cher), nous vous proposons une nouvelle offre avec 25% de r\u00e9duction.",
+            "discount": 25,
+            "duration": "12 mois",
+            "tier": "Or"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 02:09:17",
+        "response_timestamp": "2025-05-26 03:21:12",
+        "rejection_reason": "Prix trop \u00e9lev\u00e9: "
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "syst\u00e8me",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15%",
+            "message": "Cher Paula, en tant que client Or, nous vous offrons cette proposition exclusive!",
+            "discount": 15,
+            "duration": "12 mois",
+            "free_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 03:27:21",
+        "id": "ff4833c0-e93f-41b2-aedf-341d67a69dca",
+        "response_timestamp": "2025-06-07 17:45:36",
+        "rejection_details": {
+            "reason": "Services inadapt\u00e9s",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        },
+        "attempt": 1
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 21% + Service gratuit : streamingtv",
+            "message": "Cher Arthur, en tant que client Bronze, nous vous offrons cette proposition exclusive!",
+            "discount": 21,
+            "duration": "3 mois",
+            "free_services": [
+                "streamingtv"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-05-26 04:06:22",
+        "id": "06e49ccd-0892-449c-b2ba-90e0faf28aac"
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 26% + Service gratuit : multiplelines",
+            "message": "Cher Arthur, en tant que client Bronze, nous vous offrons cette proposition exclusive!",
+            "discount": 26,
+            "duration": "3 mois",
+            "free_services": [
+                "multiplelines"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-26 04:06:26",
+        "id": "b15845da-5686-44e4-a2e5-c9ec7229e773",
+        "response_timestamp": "2025-05-26 04:11:13",
+        "rejection_reason": "Prix trop \u00e9lev\u00e9: "
+    },
+    {
+        "customer_id": "0023-HGHWL",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 19% + Service gratuit : multiplelines",
+            "message": "Cher Arthur, profitez de cette offre exclusive Bronze!",
+            "discount": 19,
+            "duration": "3 mois",
+            "free_services": [
+                "multiplelines"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-26 04:20:54",
+        "id": "ebac4988-bea6-4daa-8ce2-c38d237ad8a1",
+        "response_timestamp": "2025-05-26 04:22:10"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "status": "accepted",
+        "timestamp": "2025-05-26 04:32:00",
+        "id": "01c83803-926c-4f89-bc1d-77823174245f",
+        "offer_data": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 20% + Service gratuit: streamingtv",
+            "message": "Cher Gilbert, profitez de cette offre exclusive Argent!",
+            "discount": 20,
+            "duration": "6 mois",
+            "free_services": [
+                "streamingtv"
+            ],
+            "color": "#4CAF50",
+            "symbol": "\ud83c\udfaf"
+        },
+        "response_timestamp": "2025-06-02 20:31:47"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "status": "accepted",
+        "timestamp": "2025-05-26 04:32:02",
+        "id": "4ae07c29-58ad-4101-b831-24725e2fac90",
+        "offer_data": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 7% + Service gratuit: multiplelines",
+            "message": "Cher Gilbert, profitez de cette offre exclusive Argent!",
+            "discount": 7,
+            "duration": "6 mois",
+            "free_services": [
+                "multiplelines"
+            ],
+            "color": "#4CAF50",
+            "symbol": "\ud83c\udfaf"
+        },
+        "response_timestamp": "2025-06-02 20:31:45"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-26 05:12:56",
+        "response_timestamp": "2025-06-02 20:31:42"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nGilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Gilbert, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-26 05:41:58",
+        "id": "5cae1e10-3191-408d-858a-b7fc49962f3c",
+        "response_timestamp": "2025-05-26 05:43:03"
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, T\u00e9l\u00e9phonie de base\nCher Marc, en tant que client VIP avec 23 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Marc, en tant que client VIP avec 23 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5969255864578961
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "T\u00e9l\u00e9phonie de base"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-26 09:55:56",
+        "id": "27ac7a80-07f4-4271-88a3-18fb07479147",
+        "response_timestamp": "2025-05-26 10:00:34"
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, T\u00e9l\u00e9phonie de base\nCher Marc, en tant que client VIP avec 23 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Marc, en tant que client VIP avec 23 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5969255864578961
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "T\u00e9l\u00e9phonie de base"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-26 16:32:28",
+        "id": "fb08e81b-44e2-4ea9-8c5c-f1dbdcc6f733",
+        "response_timestamp": "2025-05-26 16:33:12"
+    },
+    {
+        "customer_id": "0018-NYROU",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Argent",
+            "detail": "R\u00e9duction de 10% pendant 6 mois\nServices inclus: Internet Fiber optic\nAshley, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "message": "Ashley, votre statut Premium vous donne droit \u00e0 cette offre sp\u00e9ciale avec des avantages exclusifs!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6822238018906079
+            },
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "tier": "Argent",
+            "discount": 10,
+            "duration": "6 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-27 05:54:58",
+        "id": "0a3728e7-9188-48db-ad94-824203c58bc4",
+        "response_timestamp": "2025-05-27 06:00:41",
+        "rejection_reason": "Trop cher"
+    },
+    {
+        "customer_id": "0018-NYROU",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Argent Personnalis\u00e9e",
+            "detail": "R\u00e9duction de 25% pendant 6 mois - Bas\u00e9e sur vos pr\u00e9f\u00e9rences",
+            "message": "Nous avons adapt\u00e9 notre offre suite \u00e0 votre feedback:\n- Raison du refus: Trop cher",
+            "targeted_services": [
+                "Internet Fiber optic"
+            ],
+            "scheduled_time": "2025-05-27 06:25:53",
+            "discount": 25,
+            "duration": "6 mois",
+            "tier": "Argent"
+        },
+        "status": "pending",
+        "timestamp": "2025-05-27 05:55:53",
+        "id": "eadf72ba-f53e-456f-a8b3-55ca61868781",
+        "attempt": 2,
+        "rejection_based": true,
+        "tier": "Argent",
+        "discount": 25,
+        "duration": "6 mois"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion T\u00e9l\u00e9phonie de base",
+            "detail": "Promotion sur votre forfait t\u00e9l\u00e9phonique",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Protection appareil"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-27 06:10:29",
+        "response_timestamp": "2025-06-02 20:31:39",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Protection appareil"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748322629.26306",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Or",
+            "detail": "R\u00e9duction de 15% pendant 12 mois\nServices inclus: Internet Fiber optic, Sauvegarde en ligne\nCher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "message": "Cher Paula, en tant que client VIP avec 13 mois de fid\u00e9lit\u00e9, nous vous offrons cette proposition exclusive pour vous remercier!",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "Internet Fiber optic",
+                "Sauvegarde en ligne"
+            ],
+            "tier": "Or",
+            "discount": 15,
+            "duration": "12 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-27 13:15:23",
+        "id": "4d4d918b-66d0-4040-978f-1cf0e6ed230f",
+        "response_timestamp": "2025-05-27 13:16:00"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 5% pendant 3 mois\nServices inclus: Aucun\nMerci Scott d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "message": "Merci Scott d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6105764700772849
+            },
+            "targeted_services": [],
+            "tier": "Bronze",
+            "discount": 5,
+            "duration": "3 mois"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-27 13:16:27",
+        "id": "7737cedc-a4da-4f71-adb7-657501956359",
+        "response_timestamp": "2025-06-07 09:57:12"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Offre Bronze",
+            "detail": "R\u00e9duction de 5% pendant 3 mois\nServices inclus: Aucun\nMerci Scott d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "message": "Merci Scott d'\u00eatre notre client! Profitez de cette offre sp\u00e9ciale pour am\u00e9liorer votre exp\u00e9rience.",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6105764700772849
+            },
+            "targeted_services": [],
+            "tier": "Bronze",
+            "discount": 5,
+            "duration": "3 mois"
+        },
+        "status": "rejected",
+        "timestamp": "2025-05-27 13:16:28",
+        "id": "3cb44a0d-3712-4390-a917-476112ae35ef",
+        "response_timestamp": "2025-05-27 13:17:10",
+        "rejection_reason": "Services inadapt\u00e9s"
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Bronze Personnalis\u00e9e",
+            "detail": "R\u00e9duction de 25% pendant 3 mois - Bas\u00e9e sur vos pr\u00e9f\u00e9rences",
+            "message": "Nous avons adapt\u00e9 notre offre suite \u00e0 votre feedback:\n- Raison du refus: Services inadapt\u00e9s",
+            "targeted_services": [],
+            "scheduled_time": "2025-05-27 13:47:10",
+            "discount": 25,
+            "duration": "3 mois",
+            "tier": "Bronze"
+        },
+        "status": "accepted",
+        "timestamp": "2025-05-27 13:17:10",
+        "id": "1764dcbe-51ed-4c3a-8ca7-57963e8d1732",
+        "attempt": 2,
+        "rejection_based": true,
+        "tier": "Bronze",
+        "discount": 25,
+        "duration": "3 mois",
+        "response_timestamp": "2025-06-07 09:57:05"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Protection appareil"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-02 20:27:44",
+        "response_timestamp": "2025-06-02 20:31:36",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Protection appareil"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1748892464.300757",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $73.0/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Je pr\u00e9f\u00e8re une autre solution\n- Budget sugg\u00e9r\u00e9: $73.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-06-02 22:31:10"
+        },
+        "status": "pending",
+        "timestamp": "2025-06-02 20:31:10",
+        "id": "1748892670.5476",
+        "attempt": 2,
+        "rejection_based": true
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.719668096835732
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming",
+                "Films en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-05 08:56:09",
+        "response_timestamp": "2025-06-05 08:58:17",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Sauvegarde en ligne",
+            "Protection appareil",
+            "TV en streaming",
+            "Films en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749110169.054772",
+        "attempt": 1,
+        "rejection_reason": "Je ne suis pas satisfait du service"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $98.0/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: L'offre ne correspond pas \u00e0 mes besoins\n- Budget sugg\u00e9r\u00e9: $98.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-06-05 10:57:45"
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-05 08:57:45",
+        "id": "1749110265.664412",
+        "attempt": 2,
+        "rejection_based": true,
+        "response_timestamp": "2025-06-08 00:47:55"
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "system_auto",
+        "offer_details": {
+            "type": "Offre Personnalis\u00e9e",
+            "detail": "Bas\u00e9e sur votre budget de $98.0/mois",
+            "message": "Nous avons tenu compte de votre feedback:\n- Raison du refus: Je ne suis pas satisfait du service\n- Budget sugg\u00e9r\u00e9: $98.0/mois",
+            "targeted_services": [],
+            "scheduled_time": "2025-06-05 10:58:17"
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-05 08:58:17",
+        "id": "1749110297.263041",
+        "attempt": 2,
+        "rejection_based": true,
+        "response_timestamp": "2025-06-08 00:47:48"
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Protection appareil"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-05 10:10:47",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Protection appareil"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749114647.364536",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6186185000658575
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Support technique",
+                "TV en streaming"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-05 10:47:39",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6186185000658575
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Support technique",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749116859.605652",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Contrat \u00e0 engagement",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Protection appareil"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-06 15:16:35",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Protection appareil"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749219395.263189",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0004-TLHLJ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6825880414737705
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Protection appareil"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-06 15:38:12",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Protection appareil"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749220692.135851",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5969255864578961
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic",
+                "TV en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-06 15:55:07",
+        "response_timestamp": "2025-06-06 15:55:46",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5969255864578961
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749221707.829317",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Prix trop \u00e9lev\u00e9",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0021-IKXGC",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Bonus fid\u00e9lit\u00e9",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.8054039740357875
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-06 16:22:27",
+        "response_timestamp": "2025-06-06 16:23:17",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.8054039740357875
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749223347.220502",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Services inadapt\u00e9s",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Apr\u00e8s-midi",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "7590-VHVEG",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Contrat \u00e0 engagement",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6105764700772849
+            },
+            "targeted_services": [
+                "Internet DSL",
+                "Sauvegarde en ligne"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-07 09:55:45",
+        "response_timestamp": "2025-06-07 09:57:20",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6105764700772849
+        },
+        "targeted_services": [
+            "Internet DSL",
+            "Sauvegarde en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749286545.854007",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Services inadapt\u00e9s",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-07 10:20:05",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic",
+            "Sauvegarde en ligne",
+            "Protection appareil",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749288005.288369",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.719668096835732
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming",
+                "Films en streaming"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-07 11:30:38",
+        "response_timestamp": "2025-06-08 00:47:29",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Sauvegarde en ligne",
+            "Protection appareil",
+            "TV en streaming",
+            "Films en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749292238.719362",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0032-PGELS",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion S\u00e9curit\u00e9 en ligne",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5390583981284777
+            },
+            "targeted_services": [
+                "Internet DSL",
+                "S\u00e9curit\u00e9 en ligne"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-07 17:35:52",
+        "response_timestamp": "2025-06-07 17:42:18",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5390583981284777
+        },
+        "targeted_services": [
+            "Internet DSL",
+            "S\u00e9curit\u00e9 en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749314152.846845",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0032-PGELS",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5390583981284777
+            },
+            "targeted_services": [
+                "Internet DSL",
+                "S\u00e9curit\u00e9 en ligne"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-07 17:35:59",
+        "response_timestamp": "2025-06-07 17:42:15",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5390583981284777
+        },
+        "targeted_services": [
+            "Internet DSL",
+            "S\u00e9curit\u00e9 en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749314159.456594",
+        "attempt": 1
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.7807756106819657
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-07 17:43:05",
+        "response_timestamp": "2025-06-07 17:43:57",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.7807756106819657
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749314585.734486",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0023-XUOPT",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion T\u00e9l\u00e9phonie de base",
+            "detail": "Promotion sur votre forfait t\u00e9l\u00e9phonique",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.581864597128279
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-07 17:45:01",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic",
+            "Sauvegarde en ligne",
+            "Protection appareil",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749314701.775011",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction tarifaire globale",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.719668096835732
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming",
+                "Films en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-07 22:46:09",
+        "response_timestamp": "2025-06-07 22:46:58",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Sauvegarde en ligne",
+            "Protection appareil",
+            "TV en streaming",
+            "Films en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749332769.889056",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Services inadapt\u00e9s",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0082-OQIQY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Am\u00e9lioration Films en streaming",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5388421696251036
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Support technique",
+                "TV en streaming",
+                "Films en streaming"
+            ]
+        },
+        "status": "accepted",
+        "timestamp": "2025-06-07 23:28:07",
+        "response_timestamp": "2025-06-07 23:28:42",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5388421696251036
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Support technique",
+            "TV en streaming",
+            "Films en streaming"
+        ],
+        "effectiveness": "partially_effective",
+        "evaluation": "neutral",
+        "evaluation_timestamp": "2025-06-07 23:28:58",
+        "id": "1749335287.192519",
+        "attempt": 1,
+        "evaluation_comment": ""
+    },
+    {
+        "customer_id": "0082-OQIQY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion Internet Fiber optic",
+            "detail": "Offre sp\u00e9ciale pour votre abonnement Fiber optic",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5388421696251036
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Support technique",
+                "TV en streaming",
+                "Films en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-07 23:29:41",
+        "response_timestamp": "2025-06-07 23:30:31",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5388421696251036
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Support technique",
+            "TV en streaming",
+            "Films en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749335381.878377",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Services inadapt\u00e9s",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Apr\u00e8s-midi",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0013-EXCHZ",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Promotion TV en streaming",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.6186185000658575
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Support technique",
+                "TV en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-08 00:19:37",
+        "response_timestamp": "2025-06-08 00:20:38",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6186185000658575
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Support technique",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749338377.343601",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Services inadapt\u00e9s",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Apr\u00e8s-midi",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0011-IGKFF",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Forfait famille avec partage de donn\u00e9es",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.719668096835732
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Internet Fiber optic",
+                "Sauvegarde en ligne",
+                "Protection appareil",
+                "TV en streaming",
+                "Films en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-08 00:46:07",
+        "response_timestamp": "2025-06-08 00:47:13",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Internet Fiber optic",
+            "Sauvegarde en ligne",
+            "Protection appareil",
+            "TV en streaming",
+            "Films en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749339967.716924",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Prix trop \u00e9lev\u00e9",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "6894-LFHLY",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction fid\u00e9lit\u00e9 15% sur tous services",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.7807756106819657
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-08 00:49:45",
+        "response_timestamp": "2025-06-08 01:18:46",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.7807756106819657
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749340185.171249",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Prix trop \u00e9lev\u00e9",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction fid\u00e9lit\u00e9 15% sur tous services",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5969255864578961
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic",
+                "TV en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-08 01:19:20",
+        "response_timestamp": "2025-06-08 01:20:05",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5969255864578961
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749341960.668358",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Prix trop \u00e9lev\u00e9",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0027-KWYKW",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction fid\u00e9lit\u00e9 15% sur tous services",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5969255864578961
+            },
+            "targeted_services": [
+                "T\u00e9l\u00e9phonie de base",
+                "Lignes multiples",
+                "Internet Fiber optic",
+                "TV en streaming"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-08 01:19:22",
+        "response_timestamp": "2025-06-08 01:20:17",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5969255864578961
+        },
+        "targeted_services": [
+            "T\u00e9l\u00e9phonie de base",
+            "Lignes multiples",
+            "Internet Fiber optic",
+            "TV en streaming"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749341962.143594",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Prix trop \u00e9lev\u00e9",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Apr\u00e8s-midi",
+                "comments": ""
+            }
+        }
+    },
+    {
+        "customer_id": "0032-PGELS",
+        "manager": "manager",
+        "offer_details": {
+            "type": "Augmentation d\u00e9bit sans changement de prix",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5390583981284777
+            },
+            "targeted_services": [
+                "Internet DSL",
+                "S\u00e9curit\u00e9 en ligne"
+            ]
+        },
+        "status": "pending",
+        "timestamp": "2025-06-08 01:24:15",
+        "response_timestamp": null,
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5390583981284777
+        },
+        "targeted_services": [
+            "Internet DSL",
+            "S\u00e9curit\u00e9 en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749342255.407984",
+        "attempt": 1
+    },
+    {
+        "customer_id": "0032-PGELS",
+        "manager": "manager",
+        "offer_details": {
+            "type": "R\u00e9duction fid\u00e9lit\u00e9 15% sur tous services",
+            "detail": "D\u00e9crivez ici les termes de l'offre",
+            "message": "",
+            "churn_prediction": {
+                "Churn": "Yes",
+                "Probability": 0.5390583981284777
+            },
+            "targeted_services": [
+                "Internet DSL",
+                "S\u00e9curit\u00e9 en ligne"
+            ]
+        },
+        "status": "rejected",
+        "timestamp": "2025-06-08 01:24:21",
+        "response_timestamp": "2025-06-08 01:25:15",
+        "churn_prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5390583981284777
+        },
+        "targeted_services": [
+            "Internet DSL",
+            "S\u00e9curit\u00e9 en ligne"
+        ],
+        "effectiveness": null,
+        "evaluation": null,
+        "evaluation_timestamp": null,
+        "id": "1749342261.652912",
+        "attempt": 1,
+        "rejection_details": {
+            "reason": "Autre: sk",
+            "additional_data": {
+                "callback_requested": true,
+                "preferred_time": "Matin",
+                "comments": ""
+            }
+        }
+    }
+]

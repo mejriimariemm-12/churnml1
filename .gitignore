@@ -1,0 +1,15 @@
+# Environnement
+venv/
+.env
+
+# Données locales
+src/data/
+
+# Caches Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Logs
+*.log

@@ -1,0 +1,470 @@
+[
+    {
+        "manager": "manager",
+        "customer_id": "0002-ORFBO",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.13754054587328027
+        },
+        "timestamp": "2025-05-02 12:56:56"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0003-MKNFE",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.4384755187486291
+        },
+        "timestamp": "2025-05-02 12:57:07"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0004-TLHLJ",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6825880414737705
+        },
+        "timestamp": "2025-05-02 12:57:56"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0011-IGKFF",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.719668096835732
+        },
+        "timestamp": "2025-05-02 12:58:17"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0013-EXCHZ",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6186185000658575
+        },
+        "timestamp": "2025-05-02 13:07:33"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0013-MHZWF",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.3248993791664029
+        },
+        "timestamp": "2025-05-03 10:25:34"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "7590-VHVEG",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6105764700772849
+        },
+        "timestamp": "2025-05-03 10:43:18"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0013-SMEOE",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.05168685068663245
+        },
+        "timestamp": "2025-05-03 10:54:48"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0014-BMAQU",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.037878744667788775
+        },
+        "timestamp": "2025-05-03 10:55:08"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0015-UOCOJ",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.4332354080137264
+        },
+        "timestamp": "2025-05-03 10:55:13"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0016-QLJIS",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.01970766244812467
+        },
+        "timestamp": "2025-05-03 10:55:20"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0017-DINOC",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.01251471728499572
+        },
+        "timestamp": "2025-05-03 10:55:26"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0017-IUDMW",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.04438272723798294
+        },
+        "timestamp": "2025-05-03 10:55:48"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0018-NYROU",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6822238018906079
+        },
+        "timestamp": "2025-05-03 10:56:06"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0019-EFAEP",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.04895261887027514
+        },
+        "timestamp": "2025-05-03 11:46:38"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0019-GFNTW",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.007747615994444251
+        },
+        "timestamp": "2025-05-03 12:05:42"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0020-INWCK",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.05812316502712171
+        },
+        "timestamp": "2025-05-03 14:59:09"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0020-JDNXP",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.055616477475664505
+        },
+        "timestamp": "2025-05-03 17:20:28"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0021-IKXGC",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.8054039740357875
+        },
+        "timestamp": "2025-05-04 17:35:05"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "6894-LFHLY",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.7807756106819657
+        },
+        "timestamp": "2025-05-05 11:01:13"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0022-TCJCI",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.04940917218398914
+        },
+        "timestamp": "2025-05-08 23:47:46"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0023-HGHWL",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.6920721052258456
+        },
+        "timestamp": "2025-05-08 23:47:58"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0023-UYUPN",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.02129557153230021
+        },
+        "timestamp": "2025-05-25 08:38:39"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0023-XUOPT",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.581864597128279
+        },
+        "timestamp": "2025-05-25 08:41:44"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0027-KWYKW",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5969255864578961
+        },
+        "timestamp": "2025-05-26 09:55:03"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0030-FNXPP",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.38289405525873627
+        },
+        "timestamp": "2025-06-07 17:35:18"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0031-PVLZI",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.28072698685918596
+        },
+        "timestamp": "2025-06-07 17:35:42"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0032-PGELS",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5390583981284777
+        },
+        "timestamp": "2025-06-07 17:35:43"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0036-IHMOT",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.11779933027869342
+        },
+        "timestamp": "2025-06-07 23:17:34"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0052-DCKON",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.09022812057365671
+        },
+        "timestamp": "2025-06-07 23:25:47"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0040-HALCW",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.003002314921829732
+        },
+        "timestamp": "2025-06-07 23:25:57"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0042-JVWOJ",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.04434001156547621
+        },
+        "timestamp": "2025-06-07 23:26:02"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0042-RLHYP",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.0014971478005470667
+        },
+        "timestamp": "2025-06-07 23:26:05"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0048-LUMLS",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.163084882244202
+        },
+        "timestamp": "2025-06-07 23:26:11"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0048-PIHNL",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.008976681688582365
+        },
+        "timestamp": "2025-06-07 23:26:12"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0052-YNYOT",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.005509361972919807
+        },
+        "timestamp": "2025-06-07 23:26:17"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0056-EPFBG",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.04670356780724212
+        },
+        "timestamp": "2025-06-07 23:26:21"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0057-QBUQH",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.016186829557101847
+        },
+        "timestamp": "2025-06-07 23:26:33"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0058-EVZWM",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.2600844451591349
+        },
+        "timestamp": "2025-06-07 23:26:40"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0060-FUALY",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.2900377706292412
+        },
+        "timestamp": "2025-06-07 23:26:45"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0064-SUDOG",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.023708007881529818
+        },
+        "timestamp": "2025-06-07 23:26:48"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0064-YIJGF",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.4000925493448317
+        },
+        "timestamp": "2025-06-07 23:26:55"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0067-DKWBL",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.47775052513239386
+        },
+        "timestamp": "2025-06-07 23:27:00"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0068-FIGTF",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.09731136528450972
+        },
+        "timestamp": "2025-06-07 23:27:05"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0071-NDAFP",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.016989253989612364
+        },
+        "timestamp": "2025-06-07 23:27:10"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0074-HDKDG",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.056943845270285495
+        },
+        "timestamp": "2025-06-07 23:27:14"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0080-OROZO",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.326067126451729
+        },
+        "timestamp": "2025-06-07 23:27:22"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0076-LVEPS",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.10431298574982133
+        },
+        "timestamp": "2025-06-07 23:27:26"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0078-XZMHT",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.028400919089501493
+        },
+        "timestamp": "2025-06-07 23:27:32"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0080-EMYVY",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.10381277418857981
+        },
+        "timestamp": "2025-06-07 23:27:39"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0082-LDZUE",
+        "prediction": {
+            "Churn": "No",
+            "Probability": 0.48919309882461925
+        },
+        "timestamp": "2025-06-07 23:27:44"
+    },
+    {
+        "manager": "manager",
+        "customer_id": "0082-OQIQY",
+        "prediction": {
+            "Churn": "Yes",
+            "Probability": 0.5388421696251036
+        },
+        "timestamp": "2025-06-07 23:27:49"
+    }
+]
